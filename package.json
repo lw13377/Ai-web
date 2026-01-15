@@ -1,0 +1,11 @@
+{
+  "name": "travel-website",
+  "version": "1.0.0",
+  "description": "Travel booking website with email notifications",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.8"
+  }
+}

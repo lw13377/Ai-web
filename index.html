@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@travel - Your Journey Begins Here</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">@<span>travel</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#tours" class="nav-link">Tours</a></li>
+                <li><a href="#cruises" class="nav-link">Cruises</a></li>
+                <li><a href="#bookings" class="nav-link">Book Now</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>@<span>travel</span></h1>
+            <p class="tagline">Your Journey Begins Here</p>
+            <a href="#tours" class="btn btn-primary">Explore Destinations</a>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Maya Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="owner-placeholder">
+                            <span class="owner-initial">M</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>Meet Your Travel Expert</h2>
+                    <h3>Maya Tokhalyan</h3>
+                    <p class="title">Founder & Lead Travel Consultant</p>
+                    <p class="bio">With over <strong>30+ years of experience</strong> in the travel industry, Maya Tokhalyan has dedicated her life to creating unforgettable journeys for travelers worldwide. Having personally explored <strong>50+ countries</strong> across all seven continents, Maya brings firsthand knowledge and authentic insights to every travel plan she crafts.</p>
+                    <p class="bio">Her passion for cultural immersion, hidden gems, and personalized service has helped thousands of clients discover the world in ways they never imagined. Whether you're seeking adventure, relaxation, or cultural enrichment, Maya's expertise ensures your journey exceeds expectations.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Countries Visited</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">10K+</span>
+                            <span class="stat-label">Happy Travelers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <h2 class="section-title">Explore Our Destinations</h2>
+            <p class="section-subtitle">Choose from 20 amazing countries around the world</p>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="europe">Europe</button>
+                <button class="filter-btn" data-filter="asia">Asia</button>
+                <button class="filter-btn" data-filter="americas">Americas</button>
+                <button class="filter-btn" data-filter="africa">Africa</button>
+                <button class="filter-btn" data-filter="oceania">Oceania</button>
+            </div>
+
+            <div class="destinations-grid">
+                <!-- Europe -->
+                <div class="destination-card" data-country="France" data-region="europe" data-price="1299">
+                    <div class="card-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="country-icon">🇫🇷</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>France</h3>
+                        <p>Paris, Provence & French Riviera</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,299</span>
+                            <button class="btn btn-small" onclick="openBooking('France', 1299)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Italy" data-region="europe" data-price="1399">
+                    <div class="card-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="country-icon">🇮🇹</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Italy</h3>
+                        <p>Rome, Venice & Amalfi Coast</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,399</span>
+                            <button class="btn btn-small" onclick="openBooking('Italy', 1399)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Spain" data-region="europe" data-price="1199">
+                    <div class="card-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                        <span class="country-icon">🇪🇸</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Spain</h3>
+                        <p>Barcelona, Madrid & Seville</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,199</span>
+                            <button class="btn btn-small" onclick="openBooking('Spain', 1199)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Greece" data-region="europe" data-price="1249">
+                    <div class="card-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="country-icon">🇬🇷</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Greece</h3>
+                        <p>Athens, Santorini & Mykonos</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,249</span>
+                            <button class="btn btn-small" onclick="openBooking('Greece', 1249)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asia -->
+                <div class="destination-card" data-country="Japan" data-region="asia" data-price="1899">
+                    <div class="card-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                        <span class="country-icon">🇯🇵</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Japan</h3>
+                        <p>Tokyo, Kyoto & Mount Fuji</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,899</span>
+                            <button class="btn btn-small" onclick="openBooking('Japan', 1899)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Thailand" data-region="asia" data-price="999">
+                    <div class="card-image" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);">
+                        <span class="country-icon">🇹🇭</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Thailand</h3>
+                        <p>Bangkok, Phuket & Chiang Mai</p>
+                        <div class="card-footer">
+                            <span class="price">From $999</span>
+                            <button class="btn btn-small" onclick="openBooking('Thailand', 999)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Bali" data-region="asia" data-price="1099">
+                    <div class="card-image" style="background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);">
+                        <span class="country-icon">🇮🇩</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Ubud, Seminyak & Uluwatu</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,099</span>
+                            <button class="btn btn-small" onclick="openBooking('Bali', 1099)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Vietnam" data-region="asia" data-price="899">
+                    <div class="card-image" style="background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);">
+                        <span class="country-icon">🇻🇳</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Vietnam</h3>
+                        <p>Hanoi, Ha Long Bay & Ho Chi Minh</p>
+                        <div class="card-footer">
+                            <span class="price">From $899</span>
+                            <button class="btn btn-small" onclick="openBooking('Vietnam', 899)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Dubai" data-region="asia" data-price="1599">
+                    <div class="card-image" style="background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);">
+                        <span class="country-icon">🇦🇪</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Dubai, UAE</h3>
+                        <p>Burj Khalifa, Desert Safari & Marina</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,599</span>
+                            <button class="btn btn-small" onclick="openBooking('Dubai', 1599)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Americas -->
+                <div class="destination-card" data-country="Mexico" data-region="americas" data-price="799">
+                    <div class="card-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #feca57 100%);">
+                        <span class="country-icon">🇲🇽</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Mexico</h3>
+                        <p>Cancun, Tulum & Mexico City</p>
+                        <div class="card-footer">
+                            <span class="price">From $799</span>
+                            <button class="btn btn-small" onclick="openBooking('Mexico', 799)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Brazil" data-region="americas" data-price="1299">
+                    <div class="card-image" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                        <span class="country-icon">🇧🇷</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Brazil</h3>
+                        <p>Rio de Janeiro, Amazon & Salvador</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,299</span>
+                            <button class="btn btn-small" onclick="openBooking('Brazil', 1299)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Peru" data-region="americas" data-price="1399">
+                    <div class="card-image" style="background: linear-gradient(135deg, #b24592 0%, #f15f79 100%);">
+                        <span class="country-icon">🇵🇪</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Peru</h3>
+                        <p>Machu Picchu, Lima & Sacred Valley</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,399</span>
+                            <button class="btn btn-small" onclick="openBooking('Peru', 1399)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Costa Rica" data-region="americas" data-price="1099">
+                    <div class="card-image" style="background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%);">
+                        <span class="country-icon">🇨🇷</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Costa Rica</h3>
+                        <p>Rainforests, Beaches & Volcanos</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,099</span>
+                            <button class="btn btn-small" onclick="openBooking('Costa Rica', 1099)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Argentina" data-region="americas" data-price="1499">
+                    <div class="card-image" style="background: linear-gradient(135deg, #74ebd5 0%, #acb6e5 100%);">
+                        <span class="country-icon">🇦🇷</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Argentina</h3>
+                        <p>Buenos Aires, Patagonia & Iguazu</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,499</span>
+                            <button class="btn btn-small" onclick="openBooking('Argentina', 1499)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Africa -->
+                <div class="destination-card" data-country="Morocco" data-region="africa" data-price="1199">
+                    <div class="card-image" style="background: linear-gradient(135deg, #c94b4b 0%, #4b134f 100%);">
+                        <span class="country-icon">🇲🇦</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Morocco</h3>
+                        <p>Marrakech, Sahara & Fes</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,199</span>
+                            <button class="btn btn-small" onclick="openBooking('Morocco', 1199)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="South Africa" data-region="africa" data-price="1699">
+                    <div class="card-image" style="background: linear-gradient(135deg, #f2994a 0%, #f2c94c 100%);">
+                        <span class="country-icon">🇿🇦</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>South Africa</h3>
+                        <p>Cape Town, Safari & Garden Route</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,699</span>
+                            <button class="btn btn-small" onclick="openBooking('South Africa', 1699)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Egypt" data-region="africa" data-price="1299">
+                    <div class="card-image" style="background: linear-gradient(135deg, #d4a574 0%, #c9956c 100%);">
+                        <span class="country-icon">🇪🇬</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Egypt</h3>
+                        <p>Pyramids, Luxor & Nile Cruise</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,299</span>
+                            <button class="btn btn-small" onclick="openBooking('Egypt', 1299)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oceania -->
+                <div class="destination-card" data-country="Australia" data-region="oceania" data-price="1999">
+                    <div class="card-image" style="background: linear-gradient(135deg, #0575e6 0%, #021b79 100%);">
+                        <span class="country-icon">🇦🇺</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Australia</h3>
+                        <p>Sydney, Great Barrier Reef & Outback</p>
+                        <div class="card-footer">
+                            <span class="price">From $1,999</span>
+                            <button class="btn btn-small" onclick="openBooking('Australia', 1999)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="New Zealand" data-region="oceania" data-price="2099">
+                    <div class="card-image" style="background: linear-gradient(135deg, #134e5e 0%, #71b280 100%);">
+                        <span class="country-icon">🇳🇿</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>New Zealand</h3>
+                        <p>Queenstown, Milford Sound & Rotorua</p>
+                        <div class="card-footer">
+                            <span class="price">From $2,099</span>
+                            <button class="btn btn-small" onclick="openBooking('New Zealand', 2099)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-country="Maldives" data-region="asia" data-price="2499">
+                    <div class="card-image" style="background: linear-gradient(135deg, #00c6fb 0%, #005bea 100%);">
+                        <span class="country-icon">🇲🇻</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Maldives</h3>
+                        <p>Luxury Resorts & Crystal Waters</p>
+                        <div class="card-footer">
+                            <span class="price">From $2,499</span>
+                            <button class="btn btn-small" onclick="openBooking('Maldives', 2499)">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cruises Section -->
+    <section id="cruises" class="cruises-section">
+        <div class="container">
+            <h2 class="section-title">Luxury Cruises</h2>
+            <p class="section-subtitle">Sail the world's most beautiful waters</p>
+
+            <div class="cruises-grid">
+                <div class="cruise-card">
+                    <div class="cruise-image caribbean"></div>
+                    <div class="cruise-content">
+                        <span class="cruise-badge">Best Seller</span>
+                        <h3>Caribbean Paradise</h3>
+                        <p>7 nights exploring Jamaica, Bahamas, and Cozumel</p>
+                        <ul class="cruise-features">
+                            <li>All-inclusive dining</li>
+                            <li>Entertainment & shows</li>
+                            <li>Port excursions</li>
+                        </ul>
+                        <div class="cruise-footer">
+                            <div class="cruise-price">
+                                <span class="from">From</span>
+                                <span class="amount">$1,599</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="openCruiseBooking('Caribbean Paradise', 1599)">Book Cruise</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cruise-card">
+                    <div class="cruise-image mediterranean"></div>
+                    <div class="cruise-content">
+                        <span class="cruise-badge premium">Premium</span>
+                        <h3>Mediterranean Dreams</h3>
+                        <p>10 nights visiting Italy, Greece, and Croatia</p>
+                        <ul class="cruise-features">
+                            <li>Luxury suite options</li>
+                            <li>Gourmet dining</li>
+                            <li>Guided tours included</li>
+                        </ul>
+                        <div class="cruise-footer">
+                            <div class="cruise-price">
+                                <span class="from">From</span>
+                                <span class="amount">$2,899</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="openCruiseBooking('Mediterranean Dreams', 2899)">Book Cruise</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cruise-card">
+                    <div class="cruise-image alaska"></div>
+                    <div class="cruise-content">
+                        <span class="cruise-badge adventure">Adventure</span>
+                        <h3>Alaska Explorer</h3>
+                        <p>7 nights through glaciers and wildlife</p>
+                        <ul class="cruise-features">
+                            <li>Whale watching</li>
+                            <li>Glacier viewing</li>
+                            <li>Nature excursions</li>
+                        </ul>
+                        <div class="cruise-footer">
+                            <div class="cruise-price">
+                                <span class="from">From</span>
+                                <span class="amount">$1,999</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="openCruiseBooking('Alaska Explorer', 1999)">Book Cruise</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cruise-card">
+                    <div class="cruise-image norway"></div>
+                    <div class="cruise-content">
+                        <span class="cruise-badge">Scenic</span>
+                        <h3>Norwegian Fjords</h3>
+                        <p>8 nights through majestic fjords</p>
+                        <ul class="cruise-features">
+                            <li>Northern lights viewing</li>
+                            <li>Fjord excursions</li>
+                            <li>Viking heritage tours</li>
+                        </ul>
+                        <div class="cruise-footer">
+                            <div class="cruise-price">
+                                <span class="from">From</span>
+                                <span class="amount">$2,299</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="openCruiseBooking('Norwegian Fjords', 2299)">Book Cruise</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cruise-card">
+                    <div class="cruise-image asian"></div>
+                    <div class="cruise-content">
+                        <span class="cruise-badge exotic">Exotic</span>
+                        <h3>Asian Discovery</h3>
+                        <p>12 nights exploring Japan, Vietnam & Thailand</p>
+                        <ul class="cruise-features">
+                            <li>Cultural immersion</li>
+                            <li>Asian cuisine</li>
+                            <li>Temple visits</li>
+                        </ul>
+                        <div class="cruise-footer">
+                            <div class="cruise-price">
+                                <span class="from">From</span>
+                                <span class="amount">$3,499</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="openCruiseBooking('Asian Discovery', 3499)">Book Cruise</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cruise-card">
+                    <div class="cruise-image south-pacific"></div>
+                    <div class="cruise-content">
+                        <span class="cruise-badge luxury">Luxury</span>
+                        <h3>South Pacific Islands</h3>
+                        <p>14 nights in Tahiti, Fiji & Bora Bora</p>
+                        <ul class="cruise-features">
+                            <li>Overwater bungalows</li>
+                            <li>Snorkeling & diving</li>
+                            <li>Private beach access</li>
+                        </ul>
+                        <div class="cruise-footer">
+                            <div class="cruise-price">
+                                <span class="from">From</span>
+                                <span class="amount">$4,999</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="openCruiseBooking('South Pacific Islands', 4999)">Book Cruise</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bookings Section -->
+    <section id="bookings" class="bookings-section">
+        <div class="container">
+            <h2 class="section-title">Book Your Adventure</h2>
+            <p class="section-subtitle">Customize your perfect trip</p>
+
+            <div class="booking-wizard">
+                <!-- Step indicators -->
+                <div class="wizard-steps">
+                    <div class="step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-label">Destination</span>
+                    </div>
+                    <div class="step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-label">Travel Details</span>
+                    </div>
+                    <div class="step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-label">Flights & Hotels</span>
+                    </div>
+                    <div class="step" data-step="4">
+                        <span class="step-number">4</span>
+                        <span class="step-label">Payment</span>
+                    </div>
+                </div>
+
+                <!-- Step 1: Destination -->
+                <div class="wizard-content step-1 active">
+                    <h3>Choose Your Destination</h3>
+                    <div class="form-group">
+                        <label>Select Country</label>
+                        <select id="destination-select" class="form-control">
+                            <option value="">-- Select a destination --</option>
+                            <optgroup label="Europe">
+                                <option value="France" data-price="1299">France - From $1,299</option>
+                                <option value="Italy" data-price="1399">Italy - From $1,399</option>
+                                <option value="Spain" data-price="1199">Spain - From $1,199</option>
+                                <option value="Greece" data-price="1249">Greece - From $1,249</option>
+                            </optgroup>
+                            <optgroup label="Asia">
+                                <option value="Japan" data-price="1899">Japan - From $1,899</option>
+                                <option value="Thailand" data-price="999">Thailand - From $999</option>
+                                <option value="Bali" data-price="1099">Bali, Indonesia - From $1,099</option>
+                                <option value="Vietnam" data-price="899">Vietnam - From $899</option>
+                                <option value="Dubai" data-price="1599">Dubai, UAE - From $1,599</option>
+                                <option value="Maldives" data-price="2499">Maldives - From $2,499</option>
+                            </optgroup>
+                            <optgroup label="Americas">
+                                <option value="Mexico" data-price="799">Mexico - From $799</option>
+                                <option value="Brazil" data-price="1299">Brazil - From $1,299</option>
+                                <option value="Peru" data-price="1399">Peru - From $1,399</option>
+                                <option value="Costa Rica" data-price="1099">Costa Rica - From $1,099</option>
+                                <option value="Argentina" data-price="1499">Argentina - From $1,499</option>
+                            </optgroup>
+                            <optgroup label="Africa">
+                                <option value="Morocco" data-price="1199">Morocco - From $1,199</option>
+                                <option value="South Africa" data-price="1699">South Africa - From $1,699</option>
+                                <option value="Egypt" data-price="1299">Egypt - From $1,299</option>
+                            </optgroup>
+                            <optgroup label="Oceania">
+                                <option value="Australia" data-price="1999">Australia - From $1,999</option>
+                                <option value="New Zealand" data-price="2099">New Zealand - From $2,099</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Trip Type</label>
+                        <div class="trip-type-options">
+                            <label class="trip-type-card">
+                                <input type="radio" name="tripType" value="adventure" checked>
+                                <div class="card-inner">
+                                    <span class="icon">🏔️</span>
+                                    <span class="label">Adventure</span>
+                                </div>
+                            </label>
+                            <label class="trip-type-card">
+                                <input type="radio" name="tripType" value="relaxation">
+                                <div class="card-inner">
+                                    <span class="icon">🏖️</span>
+                                    <span class="label">Relaxation</span>
+                                </div>
+                            </label>
+                            <label class="trip-type-card">
+                                <input type="radio" name="tripType" value="cultural">
+                                <div class="card-inner">
+                                    <span class="icon">🏛️</span>
+                                    <span class="label">Cultural</span>
+                                </div>
+                            </label>
+                            <label class="trip-type-card">
+                                <input type="radio" name="tripType" value="romantic">
+                                <div class="card-inner">
+                                    <span class="icon">💑</span>
+                                    <span class="label">Romantic</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-next" onclick="nextStep(1)">Continue</button>
+                </div>
+
+                <!-- Step 2: Travel Details -->
+                <div class="wizard-content step-2">
+                    <h3>Travel Details</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Departure Date</label>
+                            <input type="date" id="departure-date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Return Date</label>
+                            <input type="date" id="return-date" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Number of Adults</label>
+                            <select id="adults" class="form-control">
+                                <option value="1">1 Adult</option>
+                                <option value="2" selected>2 Adults</option>
+                                <option value="3">3 Adults</option>
+                                <option value="4">4 Adults</option>
+                                <option value="5">5 Adults</option>
+                                <option value="6">6 Adults</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Children</label>
+                            <select id="children" class="form-control">
+                                <option value="0" selected>No Children</option>
+                                <option value="1">1 Child</option>
+                                <option value="2">2 Children</option>
+                                <option value="3">3 Children</option>
+                                <option value="4">4 Children</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-secondary" onclick="prevStep(2)">Back</button>
+                        <button class="btn btn-primary btn-next" onclick="nextStep(2)">Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Flights & Hotels -->
+                <div class="wizard-content step-3">
+                    <h3>Flights & Accommodations</h3>
+
+                    <div class="option-section">
+                        <div class="option-header">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="include-flight" checked>
+                                <span class="checkmark"></span>
+                                Include Flights
+                            </label>
+                        </div>
+                        <div class="option-content flight-options">
+                            <div class="form-group">
+                                <label>Preferred Airline</label>
+                                <select id="airline" class="form-control">
+                                    <option value="any">No Preference</option>
+                                    <option value="delta">Delta Airlines (+$0)</option>
+                                    <option value="united">United Airlines (+$50)</option>
+                                    <option value="american">American Airlines (+$50)</option>
+                                    <option value="emirates">Emirates (+$200)</option>
+                                    <option value="qatar">Qatar Airways (+$200)</option>
+                                    <option value="lufthansa">Lufthansa (+$100)</option>
+                                    <option value="british">British Airways (+$100)</option>
+                                    <option value="singapore">Singapore Airlines (+$150)</option>
+                                    <option value="ana">ANA (All Nippon Airways) (+$150)</option>
+                                    <option value="airfrance">Air France (+$100)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Class</label>
+                                <div class="class-options">
+                                    <label class="class-card">
+                                        <input type="radio" name="flightClass" value="economy" checked>
+                                        <div class="card-inner">
+                                            <span class="class-name">Economy</span>
+                                            <span class="class-price">+$0</span>
+                                        </div>
+                                    </label>
+                                    <label class="class-card">
+                                        <input type="radio" name="flightClass" value="premium">
+                                        <div class="card-inner">
+                                            <span class="class-name">Premium Economy</span>
+                                            <span class="class-price">+$400</span>
+                                        </div>
+                                    </label>
+                                    <label class="class-card">
+                                        <input type="radio" name="flightClass" value="business">
+                                        <div class="card-inner">
+                                            <span class="class-name">Business</span>
+                                            <span class="class-price">+$1,500</span>
+                                        </div>
+                                    </label>
+                                    <label class="class-card">
+                                        <input type="radio" name="flightClass" value="first">
+                                        <div class="card-inner">
+                                            <span class="class-name">First Class</span>
+                                            <span class="class-price">+$3,000</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="option-section">
+                        <div class="option-header">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="include-hotel" checked>
+                                <span class="checkmark"></span>
+                                Include Hotel
+                            </label>
+                        </div>
+                        <div class="option-content hotel-options">
+                            <div class="form-group">
+                                <label>Hotel Rating</label>
+                                <div class="hotel-rating-options">
+                                    <label class="rating-card">
+                                        <input type="radio" name="hotelRating" value="3">
+                                        <div class="card-inner">
+                                            <span class="stars">★★★</span>
+                                            <span class="rating-label">3 Star</span>
+                                            <span class="rating-price">+$0/night</span>
+                                        </div>
+                                    </label>
+                                    <label class="rating-card">
+                                        <input type="radio" name="hotelRating" value="4" checked>
+                                        <div class="card-inner">
+                                            <span class="stars">★★★★</span>
+                                            <span class="rating-label">4 Star</span>
+                                            <span class="rating-price">+$50/night</span>
+                                        </div>
+                                    </label>
+                                    <label class="rating-card">
+                                        <input type="radio" name="hotelRating" value="5">
+                                        <div class="card-inner">
+                                            <span class="stars">★★★★★</span>
+                                            <span class="rating-label">5 Star Luxury</span>
+                                            <span class="rating-price">+$150/night</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Room Type</label>
+                                <select id="room-type" class="form-control">
+                                    <option value="standard">Standard Room (+$0)</option>
+                                    <option value="deluxe">Deluxe Room (+$30/night)</option>
+                                    <option value="suite">Suite (+$80/night)</option>
+                                    <option value="villa">Villa/Bungalow (+$150/night)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="price-summary">
+                        <h4>Price Summary</h4>
+                        <div class="summary-line">
+                            <span>Base Package:</span>
+                            <span id="base-price">$0</span>
+                        </div>
+                        <div class="summary-line" id="flight-cost-line">
+                            <span>Flight:</span>
+                            <span id="flight-price">$0</span>
+                        </div>
+                        <div class="summary-line" id="hotel-cost-line">
+                            <span>Hotel:</span>
+                            <span id="hotel-price">$0</span>
+                        </div>
+                        <div class="summary-line total">
+                            <span>Total:</span>
+                            <span id="total-price">$0</span>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn btn-secondary" onclick="prevStep(3)">Back</button>
+                        <button class="btn btn-primary btn-next" onclick="nextStep(3)">Continue to Payment</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Payment -->
+                <div class="wizard-content step-4">
+                    <h3>Payment Information</h3>
+
+                    <div class="payment-summary">
+                        <div class="booking-details">
+                            <h4>Booking Summary</h4>
+                            <p><strong>Destination:</strong> <span id="summary-destination">-</span></p>
+                            <p><strong>Dates:</strong> <span id="summary-dates">-</span></p>
+                            <p><strong>Travelers:</strong> <span id="summary-travelers">-</span></p>
+                            <p><strong>Trip Type:</strong> <span id="summary-trip-type">-</span></p>
+                            <p class="total-amount"><strong>Total Amount:</strong> <span id="summary-total">$0</span></p>
+                        </div>
+                    </div>
+
+                    <form id="payment-form" class="payment-form">
+                        <div class="form-group">
+                            <label>Cardholder Name</label>
+                            <input type="text" id="card-name" class="form-control" placeholder="Name as it appears on card" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Card Number</label>
+                            <input type="text" id="card-number" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Expiry Date</label>
+                                <input type="text" id="card-expiry" class="form-control" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" id="card-cvv" class="form-control" placeholder="123" maxlength="4" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="(123) 456-7890" required>
+                        </div>
+
+                        <div class="secure-notice">
+                            <span class="lock-icon">🔒</span>
+                            <span>Your payment is secured with 256-bit SSL encryption</span>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" onclick="prevStep(4)">Back</button>
+                            <button type="submit" class="btn btn-primary btn-large">Complete Booking</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to plan your dream vacation? Contact Maya directly!</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Call Maya</h3>
+                        <p>Available Mon-Fri, 9AM-6PM EST</p>
+                        <a href="tel:+1-555-TRAVEL1" class="contact-link">(555) 872-8351</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email Us</h3>
+                        <p>We'll respond within 24 hours</p>
+                        <a href="mailto:maya@attravel.com" class="contact-link">maya@attravel.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>By appointment only</p>
+                        <span class="contact-link">123 Travel Lane, Suite 100</span>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your dream trip..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">@<span>travel</span></a>
+                    <p>Creating unforgettable journeys since 1994</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#cruises">Cruises</a></li>
+                        <li><a href="#bookings">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#tours">Europe</a></li>
+                        <li><a href="#tours">Asia</a></li>
+                        <li><a href="#tours">Americas</a></li>
+                        <li><a href="#tours">Africa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Maya</h4>
+                    <p>📞 (555) 872-8351</p>
+                    <p>✉️ maya@attravel.com</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Get exclusive travel deals and tips</p>
+                    <form id="signup-form" class="newsletter-form">
+                        <input type="text" id="signup-name" placeholder="Your Name" required>
+                        <input type="email" id="signup-email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Sign Up</button>
+                    </form>
+                    <p id="signup-message" class="signup-message"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 @travel by Maya Tokhalyan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <h2>Quick Booking</h2>
+                <p id="modal-destination"></p>
+                <p id="modal-price"></p>
+                <button class="btn btn-primary" onclick="goToBooking()">Proceed to Full Booking</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal-content success">
+            <div class="success-icon">✓</div>
+            <h2>Booking Confirmed!</h2>
+            <p>Thank you for booking with @travel!</p>
+            <p>A confirmation email has been sent to your email address.</p>
+            <p>Maya will contact you within 24 hours to finalize your travel details.</p>
+            <button class="btn btn-primary" onclick="closeSuccessModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
